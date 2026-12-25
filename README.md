@@ -82,11 +82,12 @@ Visit `http://localhost:8000` in your browser.
 4. View the results on the dashboard.
 5. Click **Test Again** to repeat.
 
-## Live Demo 
 
 ## 📸 Project Screenshot
 
-![Internet Speed Checker Dashboard](screenshots/dashboard.png)
+## 📸 Project Screenshot
+
+![Internet Speed Checker Dashboard](dashboard/dashboard.png)
 
 ## 📡 Test Metrics
 
