@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Live Internet Speed Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="brand">⚡ Speed Checker</div>
+        <span class="tag">LIVE NETWORK TEST</span>
+    </header>
+
+    <main class="container">
+        <h1>Internet Speed Test</h1>
+        <p class="subtitle">
+            Check your download, upload and connection latency.
+        </p>
+
+        <section class="test-panel">
+            <div class="gauge">
+                <svg viewBox="0 0 240 240" aria-hidden="true">
+                    <circle class="track"
+                        cx="120" cy="120" r="100"/>
+                    <circle class="meter"
+                        id="meter"
+                        cx="120" cy="120" r="100"/>
+                </svg>
+
+                <div class="gauge-value">
+                    <span id="speed">0.00</span>
+                    <small>Mbps</small>
+                </div>
+            </div>
+
+            <p id="status" aria-live="polite">Ready to test</p>
+
+            <button id="startBtn">Start Speed Test</button>
+        </section>
+
+        <section class="results">
+            <article class="result">
+                <span>↓ Download</span>
+                <strong id="download">—</strong>
+                <small>Mbps</small>
+            </article>
+
+            <article class="result">
+                <span>↑ Upload</span>
+                <strong id="upload">—</strong>
+                <small>Mbps</small>
+            </article>
+
+            <article class="result">
+                <span>◉ Ping</span>
+                <strong id="ping">—</strong>
+                <small>ms</small>
+            </article>
+
+            <article class="result">
+                <span>∿ Jitter</span>
+                <strong id="jitter">—</strong>
+                <small>ms</small>
+            </article>
+        </section>
+
+        <p class="note">
+            Speed tests consume internet data.
+        </p>
+    </main>
+
+    <footer>Live Internet Speed Checker</footer>
+
+</body>
+</html>
